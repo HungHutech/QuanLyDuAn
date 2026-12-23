@@ -2,7 +2,7 @@
 
 **MAN104 – Quản lý dự án công nghệ thông tin**
 
-Đã công bố 5/10 bài thực hành. Chọn bài trong mục lục để xem hướng dẫn và biểu mẫu. Mỗi nhóm dùng số liệu và minh chứng của đồ án mình.
+Đã công bố 6/10 bài thực hành. Chọn bài trong mục lục để xem hướng dẫn và biểu mẫu. Mỗi nhóm dùng số liệu và minh chứng của đồ án mình.
 
 ## Trình tự thực hiện
 
@@ -13,6 +13,7 @@
 | [03. Quản lý thời gian](BaiTap3/README.md) | Nhập các gói lá trong WBS. Xác định khi nào có thể bắt đầu tích hợp. |
 | [04. Quản lý chi phí](BaiTap4/README.md) | Dùng số ngày công ở bài 2 và lịch bài 3. Chốt số liệu cùng một thời điểm. |
 | [05. Quản lý chất lượng](BaiTap5/README.md) | Dùng yêu cầu Y01–Y05. Chọn bản thử và phân biệt quan sát thật với dữ liệu giả định. |
+| [06. Quản lý nhân sự](BaiTap6/README.md) | Dùng gói việc và đơn giá đã chốt. Tìm nơi quá tải trong tuần tích hợp. |
 
 ## Dữ liệu dùng xuyên suốt
 
@@ -32,4 +33,4 @@
 
 ## Ví dụ đặt tên
 
-Nhóm 04 nộp báo cáo bài 5 với tên Nhom04_BT05_BaoCao.pdf. Xem các tệp đính kèm trong hướng dẫn của bài.
+Nhóm 04 nộp báo cáo bài 6 với tên Nhom04_BT06_BaoCao.pdf. Xem các tệp đính kèm trong hướng dẫn của bài.
