@@ -2,7 +2,7 @@
 
 **MAN104 – Quản lý dự án công nghệ thông tin**
 
-Đã công bố 4/10 bài thực hành. Chọn bài trong mục lục để xem hướng dẫn và biểu mẫu. Mỗi nhóm dùng số liệu và minh chứng của đồ án mình.
+Đã công bố 5/10 bài thực hành. Chọn bài trong mục lục để xem hướng dẫn và biểu mẫu. Mỗi nhóm dùng số liệu và minh chứng của đồ án mình.
 
 ## Trình tự thực hiện
 
@@ -12,6 +12,7 @@
 | [02. Quản lý phạm vi](BaiTap2/README.md) | Dùng mục tiêu đã duyệt ở bài 1 để xác định đầu ra và mã công việc. |
 | [03. Quản lý thời gian](BaiTap3/README.md) | Nhập các gói lá trong WBS. Xác định khi nào có thể bắt đầu tích hợp. |
 | [04. Quản lý chi phí](BaiTap4/README.md) | Dùng số ngày công ở bài 2 và lịch bài 3. Chốt số liệu cùng một thời điểm. |
+| [05. Quản lý chất lượng](BaiTap5/README.md) | Dùng yêu cầu Y01–Y05. Chọn bản thử và phân biệt quan sát thật với dữ liệu giả định. |
 
 ## Dữ liệu dùng xuyên suốt
 
@@ -19,6 +20,7 @@
 - Phạm vi bản thử gồm tài khoản phụ huynh, liên kết thiết bị bằng mã một lần, hạn mức và báo cáo. Chỉ dùng dữ liệu giả lập.
 - Có 8 gói A–H, 75 ngày công và 25 ngày làm việc trong 5 tuần. Đây là thời gian dự án, khác với 10 tuần học. D và E song song. F chờ cả hai.
 - Ngân sách cơ sở 71,50 triệu đồng. Dự phòng quản lý 1,00 triệu nằm ngoài BAC. Các kịch bản rút ngắn lịch, mua ngoài hoặc thay đổi phạm vi chưa được cộng vào ngân sách đã duyệt.
+- Cuối ngày 15, PV = 42,12, EV = 36,96 và AC = 47,25 triệu đồng. Hai lỗi giả định LK01 và LK02 vẫn mở trên bản B15.
 
 ## Làm và nộp bài
 
@@ -30,4 +32,4 @@
 
 ## Ví dụ đặt tên
 
-Nhóm 04 nộp báo cáo bài 4 với tên Nhom04_BT04_BaoCao.pdf. Xem các tệp đính kèm trong hướng dẫn của bài.
+Nhóm 04 nộp báo cáo bài 5 với tên Nhom04_BT05_BaoCao.pdf. Xem các tệp đính kèm trong hướng dẫn của bài.

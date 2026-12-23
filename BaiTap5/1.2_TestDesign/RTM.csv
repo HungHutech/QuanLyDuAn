@@ -1,0 +1,6 @@
+﻿RequirementID,Description,AcceptanceCriteria,TestCaseIDs,Coverage,Status,MissingChecks
+Y01,Đăng nhập và phân quyền,Phụ huynh chỉ thấy máy đã liên kết của mình,TC01,Đã chạy,Đạt,Thử sau thu hồi quyền
+Y02,Ghép máy một lần,"Chỉ mã chưa dùng, tuổi dưới 300 giây được chấp nhận","TC02, LK01, LK02",Một phần,Chưa đạt,Bổ sung tuổi đúng 300 giây
+Y03,Hạn mức 60 phút,Không còn phút khi tổng dùng đạt 60,TC03,Một phần,Đạt ca đã chạy,Thử tại phút 59 và 61
+Y04,Báo cáo ngày,Cộng thời lượng cùng máy trong cùng ngày,TC04,Một phần,Đạt ca đã chạy,Bổ sung chuyển ngày lúc 0 giờ
+Y05,Thu hồi liên kết,Máy đã gỡ không còn xuất hiện trong phiên mới,TC05,Chờ chạy,Chưa chạy,Thử lại với hai hồ sơ
