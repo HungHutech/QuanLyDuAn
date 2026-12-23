@@ -1,0 +1,28 @@
+# Quản lý điện thoại trẻ em
+
+**MAN104 – Quản lý dự án công nghệ thông tin**
+
+Đã công bố 1/10 bài thực hành. Chọn bài trong mục lục để xem hướng dẫn và biểu mẫu. Mỗi nhóm dùng số liệu và minh chứng của đồ án mình.
+
+## Trình tự thực hiện
+
+| Bài tập | Việc cần làm |
+| --- | --- |
+| [01. Khởi tạo dự án](BaiTap1/README.md) | Chốt phạm vi, nhân sự và tiêu chí ban đầu cho bản thử. |
+
+## Dữ liệu dùng xuyên suốt
+
+- Nhóm minh họa có Nguyễn Thanh Tùng, Bùi Mạnh Toàn và Nguyễn Mạnh Hùng. Chi phí mỗi ngày công lần lượt là 1.000.000, 900.000 và 800.000 đồng.
+- Phạm vi bản thử gồm tài khoản phụ huynh, liên kết thiết bị bằng mã một lần, hạn mức và báo cáo. Chỉ dùng dữ liệu giả lập.
+
+## Làm và nộp bài
+
+1. Đọc README.md trong thư mục BaiTap tương ứng. Bài giải và dữ liệu mẫu dùng để tham khảo.
+2. Sao chép BaiLam.md hoặc mẫu Word để điền. Đổi XX thành số nhóm. Với Excel, thay các ô dữ liệu và kiểm tra công thức khi thêm dòng hoặc thay đổi quan hệ. CSV dùng UTF-8 và dấu phẩy.
+3. Nêu mã việc, đầu vào, người thực hiện, căn cứ và kết luận. Tách kết quả thực tế khỏi giả định. Thêm dòng theo nhu cầu.
+4. Theo danh sách tệp từng bài, lưu vào thư mục riêng, ví dụ BaiTap1/NopBai/Nhom04/. Chỉ nộp qua kênh lớp đã thống nhất. Nếu dùng GitHub, gửi liên kết đến đúng commit, không ghi đè bài mẫu.
+5. Rà soát tệp trước khi chia sẻ. Không nộp mật khẩu, mã ghép, định danh thiết bị, dữ liệu cá nhân của trẻ hay ảnh chưa che thông tin.
+
+## Ví dụ đặt tên
+
+Nhóm 04 nộp báo cáo bài 1 với tên Nhom04_BT01_BaoCao.pdf. Xem các tệp đính kèm trong hướng dẫn của bài.
