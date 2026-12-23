@@ -1,0 +1,18 @@
+﻿WBSCode,ParentCode,Level,Type,DeliverableOrWorkPackage,Description,OwnerRole,AcceptanceCriteria,ScheduleID,EffortPersonDays,DurationDays,Predecessors,InScope,Notes
+1,,1,Summary,Quản lý điện thoại trẻ em,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.1,1,2,Summary,Khởi tạo,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.1.1,1.1,3,Summary,Phạm vi và đặc tả,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.1.1.1,1.1.1,4,WorkPackage,Khảo sát và xác định nhu cầu,Tổng hợp hai kịch bản gia đình,Tùng,Biên bản có mục tiêu và giới hạn dữ liệu,A,9,3,,Có,Khởi đầu
+1.1.1.2,1.1.1,4,WorkPackage,Phân tích yêu cầu,Xác định năm yêu cầu Y01–Y05,Tùng,Mỗi yêu cầu có tiêu chí đạt và mã ca thử,B,9,3,A,Có,"FS, độ trễ 0"
+1.2,1,2,Summary,Xây dựng,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.2.1,1.2,3,Summary,Thiết kế và liên kết,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.2.1.1,1.2.1,4,WorkPackage,Thiết kế giao diện và dữ liệu,"Vẽ luồng ghép máy, quyền xem và mô hình dữ liệu",Tùng,Nhóm duyệt mẫu màn hình và sơ đồ,C,12,4,B,Có,"FS, độ trễ 0"
+1.2.1.2,1.2.1,4,WorkPackage,Tài khoản và liên kết thiết bị,"Tạo tài khoản, cấp và thu hồi mã ghép",Toàn,"Mã hợp lệ dùng một lần, mã hết hạn bị từ chối",D,13,6,C,Có,"FS, độ trễ 0"
+1.3,1,2,Summary,Hoàn thiện chức năng,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.3.1,1.3,3,Summary,Quy tắc và tích hợp,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.3.1.1,1.3.1,4,WorkPackage,Giới hạn và báo cáo,Tính phút còn lại và tổng phút theo ngày,Hùng,"Đúng tại phút 59, 60, 61 và đầu ngày mới",E,5,5,C,Có,"FS, độ trễ 0"
+1.3.1.2,1.3.1,4,WorkPackage,Tích hợp chức năng,Gắn hạn mức với đúng thiết bị đã liên kết,Toàn,"Thử hai hồ sơ, không lẫn dữ liệu",F,12,4,"D, E",Có,"FS, độ trễ 0"
+1.4,1,2,Summary,Chuyển giao,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.4.1,1.4,3,Summary,Chất lượng và bàn giao,Tổng hợp các nút con,Tùng,Các gói con đạt tiêu chí,,,,,Có,Không cộng lại vào tổng công
+1.4.1.1,1.4.1,4,WorkPackage,Kiểm thử và sửa lỗi,Chạy lại các ca chính và ca hồi quy,Tùng,"Không còn lỗi chặn, đủ bằng chứng và người xác nhận",G,9,3,F,Có,"FS, độ trễ 0"
+1.4.1.2,1.4.1,4,WorkPackage,Tài liệu và bàn giao,Bàn giao bản thử và hướng dẫn có phiên bản,Tùng,"Biên bản duyệt, thu hồi quyền và xóa dữ liệu thử",H,6,2,G,Có,"FS, độ trễ 0"
