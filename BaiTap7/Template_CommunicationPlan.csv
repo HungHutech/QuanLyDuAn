@@ -1,0 +1,13 @@
+﻿CommunicationID,Information,Owner,Audience,FrequencyOrTrigger,Channel,Format,Repository,Escalation
+COM-01,Họp đầu ngày,,,,,,,
+COM-02,Báo cáo tuần,,,,,,,
+COM-03,Kế hoạch đợt,,,,,,,
+COM-04,"Trình diễn, nghiệm thu",,,,,,,
+COM-05,Cải tiến cách làm,,,,,,,
+COM-06,Cảnh báo bản dựng,,,,,,,
+COM-07,Rủi ro và chất lượng,,,,,,,
+COM-08,Duyệt thay đổi,,,,,,,
+COM-09,Sự cố nghiêm trọng,,,,,,,
+COM-10,Thiết bị hoặc dịch vụ ngoài,,,,,,,
+COM-11,Tài liệu dùng thử,,,,,,,
+COM-12,"Bàn giao, kết thúc",,,,,,,
